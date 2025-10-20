@@ -1,0 +1,113 @@
+* {
+  box-sizing: border-box;
+  margin: 0%;
+  padding: 0%;
+}
+/* body {
+  text-align: center;
+} */
+.demo {
+  color: black;
+  font-size: 40px;
+  padding: 40px;
+  text-align: center;
+}
+.quality {
+  font-size: x-large;
+  font-style: oblique;
+  color: #e2b00df1;
+  text-align: center;
+}
+.booking {
+  border-radius: 3px;
+  background-color: #010000;
+  color: white;
+  border-color: aliceblue;
+  font-size: x-large;
+  text-align: center;
+}
+.ademo {
+  color: black;
+  display: inline-block;
+  text-align: center;
+}
+/* a:visited {
+  justify-content: space-around;
+  align-items: center;
+
+  color: rgb(40, 200, 155);
+  background-color: #000000;
+  text-align: center;
+} */
+.button {
+  text-align: center;
+  font-style: initial;
+  text-align: center;
+  border-radius: 0%;
+}
+.container:link {
+  justify-content: space-around;
+  align-items: center;
+
+  color: rgb(40, 200, 155);
+  background-color: #000000;
+  text-align: center;
+}
+.images {
+  width: 30%;
+  height: 10%;
+  padding: 10px;
+  display: inline-block;
+}
+.menu {
+  padding: 20px;
+  text-align: center;
+  text-transform: capitalize;
+  font-size: 28px;
+}
+.offer {
+  text-decoration: solid;
+}
+.images:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+.item:hover {
+  cursor: pointer;
+}
+
+.offer {
+  text-align: center;
+  font-style: italic;
+  color: #ffffff;
+  /* background-color: black; */
+}
+.food {
+  background-image: url(image/https://www.pexels.com/photo/photo-of-purple-flower-1172849/);
+  height: 100%;
+  width: 100%;
+  color: #ffffff;
+}
+.Italian {
+  color: rgb(146, 145, 145);
+  font-size: 20px;
+}
+h1 {
+  font-size: 20px;
+}
+.deserts {
+  font-size: 20px;
+}
+
+/* .Drink{
+  display: flex;
+  justify-content: space-evenly;
+  text-align: end;
+
+} */
+.demo-container {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+
